@@ -1,2 +1,2 @@
 # Birthday-Invitation-
-Birthday invitation card for girl friend
+Birthday invitation card for girlfriend
